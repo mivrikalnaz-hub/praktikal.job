@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №9. Оформление текста в веб-контенте</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Оформление текста в веб-контенте</h1>
+        <p class="subtitle">Практическая работа № 9</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            CSS (Cascading Style Sheets — каскадные таблицы стилей) — язык описания
+            внешнего вида HTML-документа. Если HTML отвечает на вопрос «что на
+            странице», то CSS — «как это выглядит».
+        </p>
+
+        <h2>Способы подключения стилей</h2>
+        <p>
+            Внешний файл — таблица стилей хранится в отдельном файле <code>.css</code>
+            и подключается в <code>&lt;head&gt;</code> тегом
+            <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.
+        </p>
+        <p>
+            Внутренние стили записываются в блоке <code>&lt;style&gt;</code> внутри
+            <code>&lt;head&gt;</code>. Встроенный стиль задаётся атрибутом
+            <code>style="..."</code> прямо в теге.
+        </p>
+
+        <h2>Основные свойства оформления текста</h2>
+        <ul>
+            <li><span class="term">font-family</span> — гарнитура шрифта;</li>
+            <li><span class="term">font-size</span> — размер;</li>
+            <li><span class="term">font-weight</span> — насыщенность;</li>
+            <li><span class="term">color</span> — цвет текста;</li>
+            <li><span class="term">text-align</span> — выравнивание;</li>
+            <li><span class="term">line-height</span> — межстрочный интервал;</li>
+            <li><span class="term">text-indent</span> — красная строка.</li>
+        </ul>
+
+        <h2>Селекторы</h2>
+        <p>
+            <b>По тегу</b> — <code>p { ... }</code> — действует на все абзацы.
+            <b>По классу</b> — <code>.intro { ... }</code> — на элементы с
+            <code>class="intro"</code>. <b>По идентификатору</b> —
+            <code>#header { ... }</code> — для одного уникального элемента.
+        </p>
+
+        <blockquote>
+            Текст на экране читается иначе, чем на бумаге: плотный «кирпич» строк
+            утомляет глаз, поэтому интервал и длина строки важнее украшений.
+        </blockquote>
+
+        <h2>Выделения и ссылки</h2>
+        <p>
+            Жирные фрагменты выделены тегом <b>strong</b>, курсивные — тегом
+            <i>em</i>. Ссылки подчёркиваются только при наведении:
+            <a href="#">пример ссылки</a>.
+        </p>
+    </main>
+    <footer><p>Лабораторная работа № 9.</p></footer>
+</body>
+</html>

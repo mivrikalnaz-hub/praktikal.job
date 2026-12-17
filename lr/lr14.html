@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №14. Блочная модель и отступы CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Блочная модель и отступы CSS</h1>
+        <p class="subtitle">Практическая работа № 14</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            Блочная модель CSS описывает, как элементы занимают пространство: содержимое
+            (content), внутренний отступ (padding), рамка (border) и внешний отступ
+            (margin).
+        </p>
+
+        <h2>Составляющие блочной модели</h2>
+        <ul>
+            <li><span class="term">content</span> — само содержимое элемента;</li>
+            <li><span class="term">padding</span> — внутренний отступ от содержимого до рамки;</li>
+            <li><span class="term">border</span> — рамка элемента;</li>
+            <li><span class="term">margin</span> — внешний отступ от элемента до соседей.</li>
+        </ul>
+
+        <h2>Свойство box-sizing</h2>
+        <p>
+            По умолчанию <code>width</code> задаёт только ширину содержимого. Правило
+            <code>box-sizing: border-box</code> включает в ширину padding и border —
+            это упрощает расчёты.
+        </p>
+
+        <h2>Пример блока</h2>
+        <div class="flex-item">
+            <p>У этого блока есть внутренний отступ, рамка и внешний отступ.</p>
+        </div>
+
+        <h2>Схлопывание отступов</h2>
+        <p>
+            Вертикальные <code>margin</code> соседних блоков не складываются, а
+            «схлопываются»: берётся больший из двух. Это важно учитывать при вёрстке.
+        </p>
+    </main>
+    <footer><p>Лабораторная работа № 14.</p></footer>
+</body>
+</html>

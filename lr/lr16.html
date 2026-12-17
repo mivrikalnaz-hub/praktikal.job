@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №16. Flexbox-вёрстка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Flexbox-вёрстка</h1>
+        <p class="subtitle">Практическая работа № 16</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            Flexbox — модуль CSS для выравнивания и распределения пространства между
+            элементами контейнера в одном направлении — по строке или по столбцу.
+        </p>
+
+        <h2>Основные свойства контейнера</h2>
+        <ul>
+            <li><code>display: flex</code> — включает flex-контейнер;</li>
+            <li><code>flex-direction</code> — направление главной оси;</li>
+            <li><code>justify-content</code> — выравнивание по главной оси;</li>
+            <li><code>align-items</code> — выравнивание по поперечной оси;</li>
+            <li><code>gap</code> — промежуток между элементами;</li>
+            <li><code>flex-wrap</code> — перенос элементов на новую строку.</li>
+        </ul>
+
+        <h2>Пример flex-ряда</h2>
+        <div class="flex-row">
+            <div class="flex-item"><p>Элемент 1</p></div>
+            <div class="flex-item"><p>Элемент 2</p></div>
+            <div class="flex-item"><p>Элемент 3</p></div>
+        </div>
+
+        <h2>Свойства flex-элементов</h2>
+        <p>
+            <code>flex: 1 1 200px</code> означает: элемент может расти, может
+            сжиматься, базовая ширина — 200 px. Это удобно для адаптивных карточек.
+        </p>
+    </main>
+    <footer><p>Лабораторная работа № 16.</p></footer>
+</body>
+</html>

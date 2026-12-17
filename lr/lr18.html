@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №18. Адаптивный дизайн и медиазапросы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Адаптивный дизайн и медиазапросы</h1>
+        <p class="subtitle">Практическая работа № 18</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            Адаптивный дизайн — подход, при котором страница одинаково удобно
+            выглядит на разных устройствах: компьютере, планшете и телефоне.
+        </p>
+
+        <h2>Ключевые элементы</h2>
+        <ul>
+            <li><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code> — настройка области просмотра;</li>
+            <li>гибкие единицы измерения: <code>%</code>, <code>rem</code>, <code>vw</code>;</li>
+            <li>гибкие изображения: <code>max-width: 100%</code>;</li>
+            <li>медиазапросы <code>@media</code>.</li>
+        </ul>
+
+        <h2>Медиазапросы</h2>
+        <p>
+            Медиазапрос применяет CSS-правила только при выполнении условия, например
+            при ширине окна меньше 600 px:
+        </p>
+        <blockquote>
+            @media (max-width: 600px) { body { padding: 10px; } }
+        </blockquote>
+        <p>
+            На этой странице также действует медиазапрос: на узком окне уменьшаются
+            отступы и шрифты, а картинка с обтеканием перестаёт обтекаться.
+        </p>
+
+        <h2>Проверка</h2>
+        <p>
+            Адаптивность проверяют в браузере в режиме устройства (Ctrl+Shift+M) и
+            изменением ширины окна. Вёрстка не должна «ломаться» и выходить за
+            границы.
+        </p>
+    </main>
+    <footer><p>Лабораторная работа № 18.</p></footer>
+</body>
+</html>

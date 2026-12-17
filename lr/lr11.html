@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №11. Списки и таблицы в HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Списки и таблицы в HTML</h1>
+        <p class="subtitle">Практическая работа № 11</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            Списки и таблицы — основные средства структурирования данных на
+            веб-странице. Списки перечисляют элементы, таблицы сопоставляют данные по
+            строкам и столбцам.
+        </p>
+
+        <h2>Виды списков</h2>
+        <ul>
+            <li>маркированный — <code>&lt;ul&gt;</code>;</li>
+            <li>нумерованный — <code>&lt;ol&gt;</code>;</li>
+            <li>список определений — <code>&lt;dl&gt;</code>.</li>
+        </ul>
+
+        <h2>Вложенный список</h2>
+        <ul>
+            <li>Форматы изображений
+                <ul>
+                    <li>JPEG</li>
+                    <li>PNG</li>
+                    <li>SVG</li>
+                </ul>
+            </li>
+            <li>Форматы видео</li>
+        </ul>
+
+        <h2>Таблица сравнения форматов</h2>
+        <table>
+            <thead>
+                <tr><th>Формат</th><th>Тип</th><th>Применение</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>JPEG</td><td>растровый с потерями</td><td>фотографии</td></tr>
+                <tr><td>PNG</td><td>растровый без потерь</td><td>схемы, скриншоты</td></tr>
+                <tr><td>SVG</td><td>векторный</td><td>логотипы, иконки</td></tr>
+                <tr><td>WebP</td><td>растровый современный</td><td>замена JPEG и PNG</td></tr>
+            </tbody>
+        </table>
+    </main>
+    <footer><p>Лабораторная работа № 11.</p></footer>
+</body>
+</html>

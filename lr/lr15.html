@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №15. Позиционирование и float</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Позиционирование и float</h1>
+        <p class="subtitle">Практическая работа № 15</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            Свойство <code>position</code> управляет положением элемента на странице,
+            а <code>float</code> — обтеканием элемента текстом.
+        </p>
+
+        <h2>Значения position</h2>
+        <ul>
+            <li><code>static</code> — обычное положение в потоке (по умолчанию);</li>
+            <li><code>relative</code> — смещение относительно своего места;</li>
+            <li><code>absolute</code> — относительно ближайшего позиционированного предка;</li>
+            <li><code>fixed</code> — относительно окна браузера;</li>
+            <li><code>sticky</code> — «прилипание» при прокрутке.</li>
+        </ul>
+
+        <h2>Обтекание float</h2>
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" class="float-left" role="img" aria-label="Логотип учебного проекта">
+                <rect width="220" height="120" rx="14" fill="#2e2a6b"/>
+                <text x="110" y="68" text-anchor="middle" font-family="Arial" font-size="20" fill="#fff">Логотип</text>
+            </svg>
+            Картинке задан <code>float: left</code> — она прижата к левому краю, а
+            текст обтекает её справа. После блока с обтеканием обязательно выполняется
+            сброс <code>clear: both</code>, иначе следующие элементы «поедут».
+        </p>
+        <p class="clearfix"></p>
+
+        <h2>Сброс обтекания</h2>
+        <p>
+            Сброс задаётся свойством <code>clear: left | right | both</code> или
+            классом-«клирфиксом» на следующем элементе.
+        </p>
+    </main>
+    <footer><p>Лабораторная работа № 15.</p></footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №17. CSS Grid и адаптивная сетка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>CSS Grid и адаптивная сетка</h1>
+        <p class="subtitle">Практическая работа № 17</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            CSS Grid — двумерная система вёрстки: контейнер делится на строки и
+            столбцы, а элементы размещаются в ячейках сетки.
+        </p>
+
+        <h2>Основные свойства</h2>
+        <ul>
+            <li><code>display: grid</code> — включает grid-контейнер;</li>
+            <li><code>grid-template-columns</code> — задаёт столбцы;</li>
+            <li><code>gap</code> — промежуток между ячейками;</li>
+            <li><code>repeat(auto-fit, minmax(180px, 1fr))</code> — адаптивная сетка.</li>
+        </ul>
+
+        <h2>Пример адаптивной сетки</h2>
+        <div class="grid">
+            <div class="grid-item">Ячейка 1</div>
+            <div class="grid-item">Ячейка 2</div>
+            <div class="grid-item">Ячейка 3</div>
+            <div class="grid-item">Ячейка 4</div>
+            <div class="grid-item">Ячейка 5</div>
+            <div class="grid-item">Ячейка 6</div>
+        </div>
+
+        <h2>Grid и Flexbox</h2>
+        <p>
+            Grid удобен для общей сетки страницы и галерей, Flexbox — для выравнивания
+            элементов в одном ряду. На практике их часто комбинируют.
+        </p>
+    </main>
+    <footer><p>Лабораторная работа № 17.</p></footer>
+</body>
+</html>

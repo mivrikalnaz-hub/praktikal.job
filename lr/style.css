@@ -1,0 +1,275 @@
+/* ===== Базовое оформление ===== */
+body {
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    background: #f7f7f7;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+p {
+    text-indent: 1.5em;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    color: darkslateblue;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 20px;
+    border-bottom: 2px solid darkslateblue;
+    margin-top: 24px;
+}
+
+b, strong { color: #000000; }
+i, em { color: #555555; }
+
+blockquote {
+    font-style: italic;
+    border-left: 4px solid darkslateblue;
+    padding-left: 15px;
+    color: #555555;
+}
+
+.intro {
+    font-size: 18px;
+    font-style: italic;
+    text-indent: 0;
+}
+
+.term {
+    color: darkslateblue;
+    font-weight: bold;
+}
+
+ul li { margin-bottom: 6px; }
+ul { list-style-type: square; }
+
+a { color: darkslateblue; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+code {
+    background: #e8e8f0;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+
+/* ===== Главная: меню ===== */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.menu-card {
+    display: block;
+    background: #ffffff;
+    border: 1px solid #d0d0e0;
+    border-radius: 8px;
+    padding: 18px 22px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.12);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.18);
+    text-decoration: none;
+}
+
+.menu-card h2 {
+    border-bottom: none;
+    margin: 0 0 4px 0;
+    color: darkslateblue;
+}
+
+.menu-card p {
+    text-indent: 0;
+    margin: 0;
+    color: #666666;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* ===== Шапка (градиент вместо картинки) ===== */
+.page-header {
+    background: linear-gradient(135deg, #2e2a6b, #7b74c9);
+    color: #ffffff;
+    padding: 40px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.page-header h1 {
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    text-indent: 0;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* ===== Изображения (встроенные SVG) ===== */
+img, svg {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25);
+    margin: 10px 0;
+}
+
+figure {
+    margin: 16px 0;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #666666;
+    text-align: center;
+    font-style: italic;
+}
+
+.float-left {
+    float: left;
+    margin: 0 15px 10px 0;
+    width: 220px;
+}
+
+.clearfix { clear: both; }
+.img-center { text-align: center; }
+
+.bg-block {
+    background: linear-gradient(135deg, #2e2a6b, #7b74c9);
+    color: #ffffff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.bg-block p {
+    text-indent: 0;
+    margin: 0;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 10px 14px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* ===== Таблицы ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 16px 0;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th { background: #e8e8f0; }
+
+/* ===== Формы ===== */
+form {
+    background: #ffffff;
+    border: 1px solid #d0d0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 16px 0;
+}
+
+label { display: block; margin: 10px 0 4px; font-weight: bold; }
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 14px;
+    padding: 10px 20px;
+    background: darkslateblue;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover { background: #3a2f7a; }
+
+/* ===== Flexbox ===== */
+.flex-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.flex-item {
+    flex: 1 1 200px;
+    background: #ffffff;
+    border: 1px solid #d0d0e0;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* ===== Grid ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+.grid-item {
+    background: #ffffff;
+    border: 1px solid #d0d0e0;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+}
+
+/* ===== Подвал ===== */
+footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    border-top: 1px solid #cccccc;
+    font-size: 13px;
+    color: #777777;
+    text-align: center;
+}
+
+footer p { text-indent: 0; }
+
+/* ===== Адаптивность ===== */
+@media (max-width: 600px) {
+    body { padding: 10px; font-size: 15px; }
+    h1 { font-size: 22px; }
+    h2 { font-size: 18px; }
+    .page-header { padding: 24px 12px; }
+    .float-left { float: none; width: 100%; margin: 0 0 10px 0; }
+}

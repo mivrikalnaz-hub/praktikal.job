@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №13. Формы и элементы ввода</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Формы и элементы ввода</h1>
+        <p class="subtitle">Практическая работа № 13</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            Форма — область страницы для ввода данных пользователем. Форма задаётся
+            тегом <code>&lt;form&gt;</code>, а поля — тегами
+            <code>&lt;input&gt;</code>, <code>&lt;textarea&gt;</code>,
+            <code>&lt;select&gt;</code>.
+        </p>
+
+        <h2>Пример формы обратной связи</h2>
+        <form action="#" method="post">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" placeholder="Введите имя" required>
+
+            <label for="email">Электронная почта</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+            <label for="topic">Тема</label>
+            <select id="topic" name="topic">
+                <option value="question">Вопрос</option>
+                <option value="review">Отзыв</option>
+                <option value="other">Другое</option>
+            </select>
+
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" placeholder="Текст сообщения"></textarea>
+
+            <button type="submit">Отправить</button>
+        </form>
+
+        <h2>Типы полей input</h2>
+        <ul>
+            <li><code>text</code> — текстовая строка;</li>
+            <li><code>email</code> — адрес почты с проверкой;</li>
+            <li><code>password</code> — скрытый ввод;</li>
+            <li><code>checkbox</code> — флажок;</li>
+            <li><code>radio</code> — переключатель;</li>
+            <li><code>submit</code> — кнопка отправки.</li>
+        </ul>
+    </main>
+    <footer><p>Лабораторная работа № 13.</p></footer>
+</body>
+</html>

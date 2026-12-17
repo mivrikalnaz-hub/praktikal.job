@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №8. Работа с текстом и структурой HTML-документа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Работа с текстом и структурой HTML-документа</h1>
+        <p class="subtitle">Практическая работа № 8</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            HTML (HyperText Markup Language) — язык разметки гипертекста, который
+            задаёт структуру веб-страницы: заголовки, абзацы, списки, ссылки.
+        </p>
+
+        <h2>Структура документа</h2>
+        <p>
+            Любой HTML-документ состоит из объявления <code>&lt;!DOCTYPE html&gt;</code>,
+            корневого элемента <code>&lt;html&gt;</code> и двух основных частей:
+            <code>&lt;head&gt;</code> — служебная информация и
+            <code>&lt;body&gt;</code> — видимое содержимое страницы.
+        </p>
+
+        <h2>Заголовки и абзацы</h2>
+        <p>
+            Заголовки задаются тегами от <code>&lt;h1&gt;</code> до
+            <code>&lt;h6&gt;</code>. Абзацы — тегом <code>&lt;p&gt;</code>.
+            Заголовок <code>h1</code> на странице должен быть один.
+        </p>
+
+        <h2>Выделение текста</h2>
+        <ul>
+            <li><b>strong</b> — важный фрагмент, жирный;</li>
+            <li><i>em</i> — акцент, курсив;</li>
+            <li><code>code</code> — фрагмент кода;</li>
+            <li><mark>mark</mark> — выделение маркером.</li>
+        </ul>
+
+        <h2>Списки</h2>
+        <p>Маркированный список создаётся тегом <code>&lt;ul&gt;</code>, нумерованный — <code>&lt;ol&gt;</code>.</p>
+        <ol>
+            <li>Открыть редактор кода.</li>
+            <li>Создать файл <code>index.html</code>.</li>
+            <li>Написать каркас документа.</li>
+        </ol>
+    </main>
+    <footer><p>Лабораторная работа № 8.</p></footer>
+</body>
+</html>

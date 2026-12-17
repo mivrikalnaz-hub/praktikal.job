@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №12. Гиперссылки и навигация по сайту</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Гиперссылки и навигация по сайту</h1>
+        <p class="subtitle">Практическая работа № 12</p>
+    </header>
+    <main>
+        <p><a class="back-link" href="index.html">← На главную</a></p>
+
+        <p class="intro">
+            Гиперссылка — элемент, по нажатию на который браузер переходит на другой
+            документ или к другому месту страницы. Ссылки задаются тегом
+            <code>&lt;a&gt;</code> с атрибутом <code>href</code>.
+        </p>
+
+        <h2>Виды ссылок</h2>
+        <ul>
+            <li>внешняя — на другой сайт: <a href="https://example.com">example.com</a>;</li>
+            <li>внутренняя — на другую страницу сайта: <a href="lr9.html">ЛР №9</a>;</li>
+            <li>якорная — к элементу на этой же странице: <a href="#bottom">вниз</a>.</li>
+        </ul>
+
+        <h2>Атрибуты ссылки</h2>
+        <p>
+            <code>href</code> — адрес перехода, <code>target="_blank"</code> — открыть
+            в новой вкладке, <code>title</code> — всплывающая подсказка.
+        </p>
+        <p>
+            Пример: <a href="https://example.com" target="_blank" title="Откроется в новой вкладке">внешняя ссылка</a>.
+        </p>
+
+        <h2>Навигация по сайту</h2>
+        <p>
+            Меню сайта — это набор ссылок на его страницы. На главной странице
+            <a href="index.html">index.html</a> собраны ссылки на все лабораторные
+            работы.
+        </p>
+
+        <p id="bottom">Это якорь «вниз» — к нему ведёт ссылка выше.</p>
+    </main>
+    <footer><p>Лабораторная работа № 12.</p></footer>
+</body>
+</html>
