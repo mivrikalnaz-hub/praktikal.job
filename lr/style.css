@@ -100,7 +100,7 @@ code {
     color: #666666;
 }
 
-/* ===== Вложенное меню ===== */
+/* ===== Вложенное меню (видно всегда) ===== */
 .menu-group {
     position: relative;
 }
@@ -112,15 +112,11 @@ code {
 }
 
 .submenu {
-    display: none;
+    display: block;
     list-style: none;
     margin: 8px 0 0 20px;
     padding-left: 14px;
     border-left: 2px solid #d0d0e0;
-}
-
-.menu-group:hover .submenu {
-    display: block;
 }
 
 .submenu li {
@@ -142,7 +138,7 @@ code {
     font-size: 14px;
 }
 
-/* ===== Шапка (градиент вместо картинки) ===== */
+/* ===== Шапка ===== */
 .page-header {
     background: linear-gradient(135deg, #2e2a6b, #7b74c9);
     color: #ffffff;
@@ -163,7 +159,7 @@ code {
     font-size: 14px;
 }
 
-/* ===== Изображения (встроенные SVG) ===== */
+/* ===== Изображения ===== */
 img, svg {
     max-width: 100%;
     height: auto;
