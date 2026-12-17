@@ -84,6 +84,7 @@ code {
 .menu-card:hover {
     transform: translateY(-2px);
     box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.18);
+    background: #eeeefc;
     text-decoration: none;
 }
 
@@ -97,6 +98,42 @@ code {
     text-indent: 0;
     margin: 0;
     color: #666666;
+}
+
+/* ===== Вложенное меню ===== */
+.menu-group {
+    position: relative;
+}
+
+.menu-parent {
+    display: block;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submenu {
+    display: none;
+    list-style: none;
+    margin: 8px 0 0 20px;
+    padding-left: 14px;
+    border-left: 2px solid #d0d0e0;
+}
+
+.menu-group:hover .submenu {
+    display: block;
+}
+
+.submenu li {
+    margin-bottom: 6px;
+}
+
+.submenu a {
+    color: darkslateblue;
+    font-size: 15px;
+}
+
+.submenu a:hover {
+    text-decoration: underline;
 }
 
 .back-link {
@@ -253,6 +290,47 @@ button:hover { background: #3a2f7a; }
     text-align: center;
 }
 
+.two-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #d0d0e0;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: darkslateblue;
+}
+
+.card p {
+    text-indent: 0;
+    margin-bottom: 0;
+}
+
+/* ===== Админ-панель: дерево страниц ===== */
+.page-tree {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.page-tree ul {
+    margin: 6px 0 12px 20px;
+    border-left: 2px solid #d0d0e0;
+    padding-left: 14px;
+}
+
+.page-tree li {
+    margin-bottom: 6px;
+}
+
 /* ===== Подвал ===== */
 footer {
     margin-top: 30px;
@@ -272,4 +350,5 @@ footer p { text-indent: 0; }
     h2 { font-size: 18px; }
     .page-header { padding: 24px 12px; }
     .float-left { float: none; width: 100%; margin: 0 0 10px 0; }
+    .two-cols { grid-template-columns: 1fr; }
 }
