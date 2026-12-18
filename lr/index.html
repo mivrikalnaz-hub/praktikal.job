@@ -16,9 +16,11 @@
     <main>
         <nav class="menu">
             <div class="menu-group">
-                <a class="menu-card" href="#">Лабораторные работы № 8–18 ▾</a>
+                <a class="menu-card" href="#" id="menuToggle">
+                    Лабораторные работы № 8–18 <span class="arrow">▾</span>
+                </a>
 
-                <ul class="submenu">
+                <ul class="submenu" id="submenu">
                     <li><a href="lr8.html">ЛР №8</a></li>
                     <li><a href="lr9.html">ЛР №9</a></li>
                     <li><a href="lr10.html">ЛР №10</a></li>
@@ -53,6 +55,17 @@
         </nav>
         <p>Учебный сайт по лабораторным работам № 8–18.</p>
     </footer>
+
+    <script>
+        const toggle = document.getElementById('menuToggle');
+        const submenu = document.getElementById('submenu');
+
+        toggle.addEventListener('click', function (e) {
+            e.preventDefault();
+            submenu.classList.toggle('open');
+            toggle.querySelector('.arrow').classList.toggle('open');
+        });
+    </script>
 
 </body>
 </html>
