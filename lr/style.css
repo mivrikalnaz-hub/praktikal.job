@@ -79,6 +79,8 @@ code {
     padding: 18px 22px;
     box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.12);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
+    color: darkslateblue;
+    font-weight: bold;
 }
 
 .menu-card:hover {
@@ -88,7 +90,7 @@ code {
     text-decoration: none;
 }
 
-/* ===== Вложенное меню (раскрывается при наведении) ===== */
+/* ===== Вложенное меню (по клику, с анимацией) ===== */
 .menu-group {
     position: relative;
 }
@@ -106,8 +108,7 @@ code {
     transition: max-height 0.35s ease, opacity 0.35s ease, transform 0.35s ease, margin 0.35s ease;
 }
 
-/* При наведении на всю группу — раскрывается */
-.menu-group:hover .submenu {
+.submenu.open {
     max-height: 600px;
     opacity: 1;
     transform: translateY(0);
@@ -125,6 +126,16 @@ code {
 
 .submenu a:hover {
     text-decoration: underline;
+}
+
+/* Стрелка, которая поворачивается */
+.arrow {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.arrow.open {
+    transform: rotate(180deg);
 }
 
 /* ===== Шапка ===== */
