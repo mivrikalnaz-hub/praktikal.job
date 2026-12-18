@@ -88,27 +88,9 @@ code {
     text-decoration: none;
 }
 
-.menu-card h2 {
-    border-bottom: none;
-    margin: 0 0 4px 0;
-    color: darkslateblue;
-}
-
-.menu-card p {
-    text-indent: 0;
-    margin: 0;
-    color: #666666;
-}
-
-/* ===== Вложенное меню ===== */
+/* ===== Вложенное меню (раскрывается при наведении) ===== */
 .menu-group {
     position: relative;
-}
-
-.menu-parent {
-    display: block;
-    cursor: pointer;
-    font-weight: bold;
 }
 
 .submenu {
@@ -124,13 +106,7 @@ code {
     transition: max-height 0.35s ease, opacity 0.35s ease, transform 0.35s ease, margin 0.35s ease;
 }
 
-.menu-group.open .submenu {
-    max-height: 600px;
-    opacity: 1;
-    transform: translateY(0);
-    margin-top: 8px;
-}
-
+/* При наведении на всю группу — раскрывается */
 .menu-group:hover .submenu {
     max-height: 600px;
     opacity: 1;
@@ -149,12 +125,6 @@ code {
 
 .submenu a:hover {
     text-decoration: underline;
-}
-
-.back-link {
-    display: inline-block;
-    margin-bottom: 10px;
-    font-size: 14px;
 }
 
 /* ===== Шапка ===== */
