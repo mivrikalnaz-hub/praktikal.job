@@ -5,10 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Практические работы — меню</title>
 
-    <!-- Подключаем общий style.css для единообразия с ЛР -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Встроенные стили именно для главной: меню, подменю, подвал -->
     <style>
         body {
             font-family: Arial, Verdana, sans-serif;
@@ -56,11 +52,6 @@
             box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.12);
             color: #2e2a6b;
             font-weight: bold;
-            text-decoration: none;
-        }
-
-        .menu-group {
-            position: relative;
         }
 
         .submenu {
@@ -68,19 +59,6 @@
             margin: 8px 0 0 20px;
             padding-left: 14px;
             border-left: 2px solid #d0d0e0;
-
-            max-height: 0;
-            opacity: 0;
-            overflow: hidden;
-            transform: translateY(-6px);
-            transition: max-height 0.35s ease, opacity 0.35s ease, transform 0.35s ease, margin 0.35s ease;
-        }
-
-        /* Раскрыто всегда (для скриншота) */
-        .submenu {
-            max-height: 600px;
-            opacity: 1;
-            transform: translateY(0);
         }
 
         .submenu li {
@@ -154,22 +132,20 @@
 
     <main>
         <nav class="menu">
-            <div class="menu-group">
-                <div class="menu-card">Лабораторные работы № 8–18</div>
-                <ul class="submenu">
-                    <li><a href="lr8.html">ЛР №8</a></li>
-                    <li><a href="lr9.html">ЛР №9</a></li>
-                    <li><a href="lr10.html">ЛР №10</a></li>
-                    <li><a href="lr11.html">ЛР №11</a></li>
-                    <li><a href="lr12.html">ЛР №12</a></li>
-                    <li><a href="lr13.html">ЛР №13</a></li>
-                    <li><a href="lr14.html">ЛР №14</a></li>
-                    <li><a href="lr15.html">ЛР №15</a></li>
-                    <li><a href="lr16.html">ЛР №16</a></li>
-                    <li><a href="lr17.html">ЛР №17</a></li>
-                    <li><a href="lr18.html">ЛР №18</a></li>
-                </ul>
-            </div>
+            <div class="menu-card">Лабораторные работы № 8–18</div>
+            <ul class="submenu">
+                <li><a href="lr8.html">ЛР №8</a></li>
+                <li><a href="lr9.html">ЛР №9</a></li>
+                <li><a href="lr10.html">ЛР №10</a></li>
+                <li><a href="lr11.html">ЛР №11</a></li>
+                <li><a href="lr12.html">ЛР №12</a></li>
+                <li><a href="lr13.html">ЛР №13</a></li>
+                <li><a href="lr14.html">ЛР №14</a></li>
+                <li><a href="lr15.html">ЛР №15</a></li>
+                <li><a href="lr16.html">ЛР №16</a></li>
+                <li><a href="lr17.html">ЛР №17</a></li>
+                <li><a href="lr18.html">ЛР №18</a></li>
+            </ul>
         </nav>
 
         <figure>
