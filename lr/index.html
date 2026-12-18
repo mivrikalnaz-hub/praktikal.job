@@ -6,7 +6,7 @@
     <title>Практические работы — меню</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
     <header class="page-header">
         <h1>Практические работы</h1>
@@ -15,8 +15,8 @@
 
     <main>
         <nav class="menu">
-            <div class="menu-group">
-                <a class="menu-card menu-parent" href="#">Лабораторные работы № 8–18 ▾</a>
+            <div class="menu-group open">
+                <div class="menu-card menu-parent">Лабораторные работы № 8–18</div>
                 <ul class="submenu">
                     <li><a href="lr8.html">ЛР №8</a></li>
                     <li><a href="lr9.html">ЛР №9</a></li>
@@ -41,7 +41,15 @@
         </figure>
     </main>
 
-    <footer>
+    <footer id="bottom">
+        <nav class="footer-menu">
+            <a href="index.html">Главная</a>
+            <a href="lr8.html">ЛР №8</a>
+            <a href="lr9.html">ЛР №9</a>
+            <a href="lr10.html">ЛР №10</a>
+            <a href="#top">Наверх ↑</a>
+            <a href="#bottom">Вниз ↓</a>
+        </nav>
         <p>Учебный сайт по лабораторным работам № 8–18.</p>
     </footer>
 
