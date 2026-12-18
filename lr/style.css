@@ -124,7 +124,6 @@ code {
     transition: max-height 0.35s ease, opacity 0.35s ease, transform 0.35s ease, margin 0.35s ease;
 }
 
-/* Раскрыто по классу open (для скриншота) */
 .menu-group.open .submenu {
     max-height: 600px;
     opacity: 1;
@@ -132,7 +131,6 @@ code {
     margin-top: 8px;
 }
 
-/* И при наведении */
 .menu-group:hover .submenu {
     max-height: 600px;
     opacity: 1;
