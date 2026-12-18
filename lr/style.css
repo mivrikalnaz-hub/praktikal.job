@@ -100,7 +100,7 @@ code {
     color: #666666;
 }
 
-/* ===== Вложенное меню с анимацией ===== */
+/* ===== Вложенное меню ===== */
 .menu-group {
     position: relative;
 }
@@ -117,7 +117,6 @@ code {
     padding-left: 14px;
     border-left: 2px solid #d0d0e0;
 
-    /* Скрыто по умолчанию */
     max-height: 0;
     opacity: 0;
     overflow: hidden;
@@ -125,9 +124,17 @@ code {
     transition: max-height 0.35s ease, opacity 0.35s ease, transform 0.35s ease, margin 0.35s ease;
 }
 
-/* При наведении — плавно раскрывается */
+/* Раскрыто по классу open (для скриншота) */
+.menu-group.open .submenu {
+    max-height: 600px;
+    opacity: 1;
+    transform: translateY(0);
+    margin-top: 8px;
+}
+
+/* И при наведении */
 .menu-group:hover .submenu {
-    max-height: 500px;
+    max-height: 600px;
     opacity: 1;
     transform: translateY(0);
     margin-top: 8px;
@@ -325,6 +332,22 @@ button:hover { background: #3a2f7a; }
     margin-bottom: 0;
 }
 
+/* ===== Админ-панель: дерево страниц ===== */
+.page-tree {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.page-tree ul {
+    margin: 6px 0 12px 20px;
+    border-left: 2px solid #d0d0e0;
+    padding-left: 14px;
+}
+
+.page-tree li {
+    margin-bottom: 6px;
+}
+
 /* ===== Подвал ===== */
 footer {
     margin-top: 30px;
@@ -336,6 +359,24 @@ footer {
 }
 
 footer p { text-indent: 0; }
+
+/* ===== Меню подвала ===== */
+.footer-menu {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.footer-menu a {
+    font-size: 14px;
+    color: darkslateblue;
+}
+
+.footer-menu a:hover {
+    text-decoration: underline;
+}
 
 /* ===== Адаптивность ===== */
 @media (max-width: 600px) {
