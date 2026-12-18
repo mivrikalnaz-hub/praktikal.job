@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Практические работы № 8–18</title>
+        <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/</link>
+        <description>Учебный сайт по лабораторным работам № 8–18</description>
+        <language>ru</language>
+
+        <item>
+            <title>ЛР №8. Работа с текстом и структурой HTML-документа</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr8.html</link>
+            <description>Основы HTML: структура документа, заголовки, абзацы, списки.</description>
+            <pubDate>Mon, 17 Dec 2026 10:00:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №9. Оформление текста в веб-контенте</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr9.html</link>
+            <description>CSS: подключение стилей, шрифты, отступы, читаемость текста.</description>
+            <pubDate>Mon, 17 Dec 2026 10:05:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №10. Вставка изображений в веб-документ</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr10.html</link>
+            <description>Тег img, форматы JPEG/PNG/SVG, оформление изображений через CSS.</description>
+            <pubDate>Mon, 17 Dec 2026 10:10:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №11. Списки и таблицы в HTML</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr11.html</link>
+            <description>Маркированные, нумерованные списки, таблицы и объединение ячеек.</description>
+            <pubDate>Mon, 17 Dec 2026 10:15:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №12. Гиперссылки и навигация по сайту</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr12.html</link>
+            <description>Виды ссылок, якоря, навигация.</description>
+            <pubDate>Mon, 17 Dec 2026 10:20:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №13. Формы и элементы ввода</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr13.html</link>
+            <description>Формы, input, textarea, select, кнопки.</description>
+            <pubDate>Mon, 17 Dec 2026 10:25:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №14. Блочная модель и отступы CSS</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr14.html</link>
+            <description>Content, padding, border, margin, box-sizing.</description>
+            <pubDate>Mon, 17 Dec 2026 10:30:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №15. Позиционирование и float</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr15.html</link>
+            <description>position, float, clear, обтекание.</description>
+            <pubDate>Mon, 17 Dec 2026 10:35:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №16. Flexbox-вёрстка</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr16.html</link>
+            <description>display: flex, направление, выравнивание, gap.</description>
+            <pubDate>Mon, 17 Dec 2026 10:40:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №17. CSS Grid и адаптивная сетка</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr17.html</link>
+            <description>display: grid, repeat(auto-fit, minmax), карточки.</description>
+            <pubDate>Mon, 17 Dec 2026 10:45:00 +0300</pubDate>
+        </item>
+
+        <item>
+            <title>ЛР №18. Адаптивный дизайн и медиазапросы</title>
+            <link>https://mivrikalnaz-hub.github.io/ИМЯ_РЕПОЗИТОРИЯ/lr18.html</link>
+            <description>@media, viewport, гибкие единицы и адаптивность.</description>
+            <pubDate>Mon, 17 Dec 2026 10:50:00 +0300</pubDate>
+        </item>
+    </channel>
+</rss>
